@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html class="dark" lang="he" dir="rtl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>השתלמות קיץ - AI בינה בכיתה</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ac8eff",
+                        "on-surface": "#ffffff",
+                        "surface-container": "#1a1919",
+                        "on-error-container": "#ffb2b9",
+                        "on-secondary-container": "#d2d0cf",
+                        "tertiary": "#f9f9f9",
+                        "tertiary-dim": "#ebebeb",
+                        "surface-container-highest": "#262626",
+                        "surface-container-low": "#131313",
+                        "on-primary-container": "#2a0070",
+                        "tertiary-fixed": "#ffffff",
+                        "primary": "#b89fff",
+                        "on-tertiary-fixed-variant": "#6c6d6e",
+                        "surface-bright": "#2c2c2c",
+                        "on-error": "#490013",
+                        "outline-variant": "#494847",
+                        "tertiary-fixed-dim": "#f0f1f1",
+                        "on-secondary-fixed": "#403f3f",
+                        "inverse-surface": "#fcf8f8",
+                        "on-secondary": "#525151",
+                        "on-tertiary-fixed": "#4f5051",
+                        "outline": "#777575",
+                        "on-primary": "#37008e",
+                        "surface-container-high": "#201f1f",
+                        "background": "#050505",
+                        "surface": "#0e0e0e",
+                        "on-background": "#ffffff",
+                        "primary-fixed-dim": "#a07dff",
+                        "primary-container": "#ac8eff",
+                        "secondary-container": "#474646",
+                        "secondary-dim": "#d7d4d3",
+                        "on-surface-variant": "#adaaaa",
+                        "error-dim": "#d73357",
+                        "surface-dim": "#0e0e0e",
+                        "on-primary-fixed-variant": "#350088",
+                        "primary-dim": "#834fff",
+                        "secondary": "#e5e2e1",
+                        "inverse-primary": "#6d23f9",
+                        "on-tertiary": "#5e5f60",
+                        "error": "#ff6e84",
+                        "on-primary-fixed": "#000000",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#565554",
+                        "surface-tint": "#b89fff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Heebo", "sans-serif"],
+                        "body": ["Heebo", "sans-serif"],
+                        "label": ["Heebo", "sans-serif"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Heebo', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .glow-sphere {
+            filter: blur(120px);
+            opacity: 0.25;
+            background: radial-gradient(circle, #3b82f6 0%, transparent 70%);
+        }
+        .text-gradient-gold {
+            background: linear-gradient(to bottom, #ffffff 0%, #ffdfa9 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+<main>
+<!-- Hero Section -->
+<section class="relative pt-16 md:pt-24 pb-16 px-6 overflow-hidden min-h-[90vh] flex flex-col justify-center">
+<!-- Background Image Overlays -->
+<div class="absolute top-0 left-0 w-full h-full opacity-40 mix-blend-screen pointer-events-none z-0">
+<img alt="רקע טכנולוגי" class="w-full h-full object-cover object-top" src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop"/>
+<div class="absolute inset-0 bg-gradient-to-b from-[#050505] via-transparent to-[#050505]"></div>
+</div>
+<div class="absolute -top-20 -left-20 w-[600px] h-[600px] glow-sphere z-0"></div>
+
+<div class="relative z-10 max-w-4xl mx-auto text-center mt-8 md:mt-0">
+<div class="mb-6 flex flex-col items-center justify-center">
+<span class="text-sm md:text-base font-bold text-white tracking-wide">משרד החינוך</span>
+<span class="text-xs md:text-sm text-white tracking-widest text-center">הפיקוח על מגמות טכנולוגיות תקשורת</span>
+</div>
+
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 mb-8 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-blue-300 font-label">תשפ"ו</span>
+</div>
+
+<h2 class="text-2xl md:text-3xl font-headline font-bold text-primary-dim mb-2 tracking-wide">השתלמות קיץ</h2>
+<h1 class="text-5xl md:text-7xl font-headline font-black leading-tight tracking-tight text-white mb-6">
+<span class="text-gradient-gold">AI בינה בכיתה</span>
+</h1>
+<p class="text-blue-200 text-xl md:text-2xl font-headline font-medium tracking-wide mb-10 max-w-2xl mx-auto">
+                    יצירה באמצעות כלי בינה מלאכותית של גוגל
+                </p>
+
+<!-- Uploaded Hero Image -->
+<div class="w-full max-w-3xl mx-auto mb-12 rounded-2xl overflow-hidden shadow-[0_0_40px_rgba(172,142,255,0.15)] border border-white/10 relative">
+<img alt="ההשתלמות מיועדת לכל המורים במגמות התקשורת בחינוך הטכנולוגי. ההדרכה תעשה באופן פיזי על מחשבים אישיים. אין צורך בידע מוקדם - ההשתלמות מתאימה לכל רמות הידע." class="w-full h-auto object-cover" src="Gemini_Generated_Image_2d6i7j2d6i7j2d6i.jpg"/>
+</div>
+
+<!-- Conference Details Card -->
+<div class="max-w-2xl mx-auto bg-white/5 border border-white/10 rounded-2xl p-8 backdrop-blur-xl mb-12 text-right">
+<h3 class="text-primary text-sm font-bold tracking-widest mb-6 border-b border-white/10 pb-2">פרטי ההשתלמות</h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="calendar_month">calendar_month</span>
+<div>
+<p class="text-white/60 text-xs font-bold uppercase tracking-tighter mb-1">תאריך ושעות</p>
+<p class="text-white font-medium text-lg">23-25.6 | בין השעות 9:00-15:30</p>
+<p class="text-blue-200/80 text-sm mt-1">שלושה ימים (בנוסף לשני מפגשי הכנה קצרים מקוונים ב-18.6 ו-22.6)</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="groups">groups</span>
+<div>
+<p class="text-white/60 text-xs font-bold uppercase tracking-tighter mb-1">קהל יעד</p>
+<p class="text-white font-medium text-lg">ההשתלמות מיועדת לכל המורים במגמות התקשורת בחינוך הטכנולוגי.</p>
+<p class="text-blue-200/80 text-sm mt-1">אין צורך בידע מוקדם - ההשתלמות מתאימה לכל רמות הידע.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="location_on">location_on</span>
+<div>
+<p class="text-white/60 text-xs font-bold uppercase tracking-tighter mb-1">מיקום וסגנון למידה</p>
+<p class="text-white font-medium text-lg">סמינר הקיבוצים</p>
+<p class="text-blue-200/80 text-sm mt-1">ההדרכה תעשה באופן פיזי על מחשבים אישיים.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="tag">tag</span>
+<div>
+<p class="text-white/60 text-xs font-bold uppercase tracking-tighter mb-1">מס' פתרון למידה במצפן</p>
+<p class="text-white font-black text-2xl text-gradient-gold tracking-widest">214815</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="https://portal.smkb.ac.il/Portals/ex/registration/summer" target="_blank" rel="noopener noreferrer" class="bg-white text-black font-bold py-5 px-10 rounded-lg text-lg flex items-center justify-center gap-3 shadow-2xl transition-all hover:scale-[1.02] active:scale-95 w-full sm:w-auto">
+                        רישום בפורטל המכללה
+                        <span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</a>
+<a href="https://poh.education.gov.il/professional-development/compass-system/" target="_blank" rel="noopener noreferrer" class="bg-surface-container-high border border-white/20 hover:bg-white/5 text-white font-bold py-5 px-10 rounded-lg text-lg flex items-center justify-center gap-3 shadow-2xl transition-all hover:scale-[1.02] active:scale-95 w-full sm:w-auto">
+                        רישום במערכת מצפן
+                        <span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Syllabus/Topics Section -->
+<section class="bg-surface-container-low py-24 px-6 relative border-t border-white/5">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex flex-col md:flex-row items-center justify-between mb-16 gap-6 text-center md:text-right">
+<div>
+<h2 class="text-4xl font-headline font-bold text-white mb-2 tracking-tight">נושאי ההשתלמות</h2>
+<div class="h-1 w-20 bg-primary mx-auto md:mr-0"></div>
+<p class="text-on-surface-variant mt-4 text-lg">הצגת חידושים עדכניים בסביבת גוגל חינוך ולמידה מעשית.</p>
+</div>
+<div class="hidden md:flex gap-8 opacity-40">
+<span class="material-symbols-outlined text-3xl" data-icon="psychology">psychology</span>
+<span class="material-symbols-outlined text-3xl" data-icon="smart_toy">smart_toy</span>
+<span class="material-symbols-outlined text-3xl" data-icon="auto_awesome">auto_awesome</span>
+<span class="material-symbols-outlined text-3xl" data-icon="cast_for_education">cast_for_education</span>
+</div>
+</div>
+
+<!-- Topics List (Replaced Grid) -->
+<div class="max-w-4xl mx-auto flex flex-col gap-4">
+<!-- Topic 1 -->
+<div class="group bg-surface-container-high rounded-xl border border-white/5 overflow-hidden transition-all hover:border-primary/30 hover:bg-white/[0.02] flex items-center p-5 md:p-6 gap-6">
+<div class="w-14 h-14 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="chat">chat</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-xl mb-1">כתיבת פרומפטים</h4>
+<p class="text-on-surface-variant text-base leading-relaxed">תקשורת יעילה ומדויקת מול מודלי שפה.</p>
+</div>
+</div>
+<!-- Topic 2 -->
+<div class="group bg-surface-container-high rounded-xl border border-white/5 overflow-hidden transition-all hover:border-primary/30 hover:bg-white/[0.02] flex items-center p-5 md:p-6 gap-6">
+<div class="w-14 h-14 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="smart_toy">smart_toy</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-xl mb-1">יצירת בוטים לימודיים</h4>
+<p class="text-on-surface-variant text-base leading-relaxed">פיתוח סייעני למידה חכמים ומותאמים אישית.</p>
+</div>
+</div>
+<!-- Topic 3 -->
+<div class="group bg-surface-container-high rounded-xl border border-white/5 overflow-hidden transition-all hover:border-primary/30 hover:bg-white/[0.02] flex items-center p-5 md:p-6 gap-6">
+<div class="w-14 h-14 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="play_circle">play_circle</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-xl mb-1" dir="rtl">מולטימדיה ב-NotebookLM</h4>
+<p class="text-on-surface-variant text-base leading-relaxed">שילוב וידאו, אודיו וטקסט בלמידה ומחקר.</p>
+</div>
+</div>
+<!-- Topic 4 -->
+<div class="group bg-surface-container-high rounded-xl border border-white/5 overflow-hidden transition-all hover:border-primary/30 hover:bg-white/[0.02] flex items-center p-5 md:p-6 gap-6">
+<div class="w-14 h-14 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="imagesmode">imagesmode</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-xl mb-1">יצירת תמונות ווידאו</h4>
+<p class="text-on-surface-variant text-base leading-relaxed">כלים ויזואליים מתקדמים לשיפור ההוראה.</p>
+</div>
+</div>
+<!-- Topic 5 -->
+<div class="group bg-surface-container-high rounded-xl border border-white/5 overflow-hidden transition-all hover:border-primary/30 hover:bg-white/[0.02] flex items-center p-5 md:p-6 gap-6">
+<div class="w-14 h-14 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="app_shortcut">app_shortcut</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-xl mb-1">יצירה ועיצוב אפליקציות</h4>
+<p class="text-on-surface-variant text-base leading-relaxed">פיתוח יישומים לימודיים אינטראקטיביים.</p>
+</div>
+</div>
+<!-- Topic 6 -->
+<div class="group bg-surface-container-high rounded-xl border border-white/5 overflow-hidden transition-all hover:border-primary/30 hover:bg-white/[0.02] flex items-center p-5 md:p-6 gap-6">
+<div class="w-14 h-14 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-xl mb-1">ועוד עדכונים וחידושים</h4>
+<p class="text-on-surface-variant text-base leading-relaxed">הצצה לכלים מתקדמים ומפתיעים נוספים.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Dual Registration Alert Section -->
+<section class="py-24 px-6 bg-background relative overflow-hidden">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-96 h-96 bg-error/10 blur-[100px] rounded-full pointer-events-none"></div>
+<div class="max-w-4xl mx-auto bg-surface-container rounded-3xl p-8 md:p-12 border border-error/30 relative z-10 shadow-[0_0_40px_rgba(255,110,132,0.1)]">
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+<div class="w-24 h-24 flex-shrink-0 bg-error/20 rounded-full flex items-center justify-center animate-pulse">
+<span class="material-symbols-outlined text-error text-5xl" data-icon="warning">warning</span>
+</div>
+<div class="flex-1 text-center md:text-right">
+<h2 class="text-3xl md:text-4xl font-headline font-bold text-white mb-4">שימו לב - הרשמה כפולה!</h2>
+<p class="text-on-surface-variant text-lg md:text-xl mb-6">
+                    על מנת להבטיח את מקומכם בהשתלמות, <strong class="text-error-dim font-bold">חובה</strong> להשלים את תהליך הרישום בשני מוקדים במקביל:
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mb-8">
+<div class="flex-1 bg-white/5 border border-white/10 p-4 rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">looks_one</span>
+<div>
+<p class="text-white font-bold">מערכת מצפן</p>
+<p class="text-sm text-white/60">מס' פתרון: 214815</p>
+</div>
+</div>
+<div class="flex-1 bg-white/5 border border-white/10 p-4 rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">looks_two</span>
+<div>
+<p class="text-white font-bold">פורטל המכללה</p>
+<p class="text-sm text-white/60">סמינר הקיבוצים</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="https://portal.smkb.ac.il/Portals/ex/registration/summer" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 bg-primary hover:bg-primary-dim text-black font-bold py-4 px-6 rounded-lg text-lg items-center justify-center gap-2 transition-all text-center">
+                    רישום בפורטל המכללה
+                    <span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+<a href="https://poh.education.gov.il/professional-development/compass-system/" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 bg-surface-bright border border-white/20 hover:bg-white/10 text-white font-bold py-4 px-6 rounded-lg text-lg items-center justify-center gap-2 transition-all text-center">
+                    רישום במערכת מצפן
+                    <span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+</body></html>
